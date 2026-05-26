@@ -1,6 +1,6 @@
-A full-stack web application for buying and selling cars.
+Welcome to the documentation for the AI-Assisted Car Marketplace. This is a white-label ready, full-stack web application for buying and selling cars.
 With AI Car Marketplace, you can browse available vehicles, save your favorites, book test drives, and manage your car inventory.
-The platform includes a complete admin portal for dealership management.
+The platform includes a complete admin portal for dealership management, including dynamic branding to easily customise the application's identity.
 
 # Features
 ## Authentication
