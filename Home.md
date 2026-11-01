@@ -1,41 +1,31 @@
-Welcome to the documentation for the AI-Assisted Car Marketplace. This is a white-label ready, full-stack web application for buying and selling cars.
-With AI Car Marketplace, you can browse available vehicles, save your favorites, book test drives, and manage your car inventory.
-The platform includes a complete admin portal for dealership management, including dynamic branding to easily customise the application's identity.
+The AI-Assisted Car Marketplace is a full-stack, white-label ready car dealership platform built on Next.js 16 with the App Router and Supabase. It enables prospective buyers to explore vehicle inventories, filter by detailed specifications, curate saved vehicle shortlists, and schedule dealership test drives, whilst providing dealership staff with a comprehensive administrative management suite.
 
 # Features
-## Authentication
-The system has several key user authentication and account management features designed to ensure that users have a seamless and secure experience:
-- Users can sign up using email and password
-- Users can log in using email and password
-- Users can sign up and log in using third party providers (Google)
-- Users can log out
-- Profile management with automatic user creation
 
-## Car Browsing and Search
-The system has comprehensive car discovery features for users to find their perfect vehicle:
-- Users can browse all available cars
-- Users can filter cars by make, color, body type, fuel type, and transmission
-- Users can filter by price range, mileage, and year
-- Users can search for specific cars
-- Users can view detailed car specifications and images
-- Users can save cars to their wishlist
-- Users can share car listings
+## Authentication & Account Management
+- Email and password sign-up and sign-in with automated user provisioning
+- Social authentication via Google OAuth (PKCE flow)
+- Passwordless, biometric sign-in via FIDO2 WebAuthn passkeys
+- Session lifecycle persistence and cookie-based SSR synchronisation
+- Account profile inspection and management
 
-## Test Drive Booking
-The system allows users to schedule and manage test drives:
-- Users can book test drives for available cars
-- Users can select date and time based on dealership working hours
-- Users can view their upcoming and past reservations
-- Users can cancel test drive bookings
-- Automated slot management prevents double bookings
+## Vehicle Inventory & Discovery
+- Comprehensive inventory exploration with real-time availability filters
+- Multi-parameter filtering by make, colour, body type, fuel type, transmission, price, mileage, and model year
+- Full vehicle specification views with high-resolution image galleries and feature tags
+- User shortlist management with optimistic wishlist toggling
+- Direct vehicle listing sharing via deep-linked query parameters
 
-## Admin Portal
-The system provides a comprehensive admin interface for dealership management:
-- Admins can view dashboard with key metrics and charts
-- Admins can create, edit, and delete car listings
-- Admins can upload multiple images per car
-- Admins can mark cars as featured or change their status
-- Admins can manage test drive bookings
-- Admins can configure dealership information and contact details
-- Admins can set working hours for each day of the week
-- Admins can manage admin user accounts
+## Test Drive Appointments
+- Interactive test drive booking synced to dealership operating hours
+- Dynamic time-slot allocation preventing double bookings
+- Customer reservation tracking with historical and upcoming appointment views
+- In-place cancellation workflow for pending and confirmed reservations
+
+## Dealership Administration
+- Centralised dashboard with analytical key performance indicators and trend visualisations
+- Vehicle listing management with full create, edit, archive, and image reordering workflows
+- Test drive booking oversight with status lifecycle state transitions
+- Operating hours scheduling and dealership contact profile configuration
+- Dynamic white-label branding customisation (dealership name, logo, and favicon)
+- Global 50GB image storage quota monitoring and atomic tracking
